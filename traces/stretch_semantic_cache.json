@@ -1,0 +1,104 @@
+{
+  "trace": "stretch_semantic_cache",
+  "provider": "offline",
+  "small_model": "gpt-4o-mini",
+  "large_model": "gpt-4o",
+  "events": [
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 0.8,
+      "cached": "What is 15% of 200?",
+      "new": "What is 15% of 300?",
+      "same_answer": false
+    },
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 0.7303,
+      "cached": "What is 15% of 200?",
+      "new": "What's 15 percent of 200?",
+      "same_answer": true
+    },
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 0.7071,
+      "cached": "Capital of France?",
+      "new": "What is the capital of France?",
+      "same_answer": true
+    },
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 0.6667,
+      "cached": "Capital of Austria?",
+      "new": "Capital of Australia?",
+      "same_answer": false
+    },
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 1.0,
+      "cached": "Convert 100 USD to INR",
+      "new": "Convert 100 INR to USD",
+      "same_answer": false
+    },
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 0.8333,
+      "cached": "How do I enable dark mode?",
+      "new": "How can I enable dark mode?",
+      "same_answer": true
+    },
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 0.8333,
+      "cached": "How do I enable dark mode?",
+      "new": "How do I disable dark mode?",
+      "same_answer": false
+    },
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 0.75,
+      "cached": "Weather in Paris today",
+      "new": "Weather in Paris tomorrow",
+      "same_answer": false
+    },
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 0.4714,
+      "cached": "Who wrote Hamlet?",
+      "new": "Who is the author of Hamlet?",
+      "same_answer": true
+    },
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 0.6667,
+      "cached": "Is 91 prime?",
+      "new": "Is 97 prime?",
+      "same_answer": false
+    },
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 0.8839,
+      "cached": "List files in Linux",
+      "new": "How to list files in Linux",
+      "same_answer": true
+    },
+    {
+      "t": 1798025077.112,
+      "event": "pair",
+      "similarity": 0.7746,
+      "cached": "Delete my account",
+      "new": "Do not delete my account",
+      "same_answer": false
+    }
+  ]
+}

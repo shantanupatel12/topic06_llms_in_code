@@ -1,0 +1,908 @@
+{
+  "trace": "task5_router_cache",
+  "provider": "offline",
+  "small_model": "gpt-4o-mini",
+  "large_model": "gpt-4o",
+  "events": [
+    {
+      "t": 1798025077.094,
+      "event": "request",
+      "n": 1,
+      "q": "What is the largest ocean?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.095,
+      "event": "request",
+      "n": 2,
+      "q": "What is the capital of Japan?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.095,
+      "event": "request",
+      "n": 3,
+      "q": "How many bytes are in a kibibyte?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.096,
+      "event": "request",
+      "n": 4,
+      "q": "Why is the sum of two odd numbers always even? End with the single word: even or odd.",
+      "model": "gpt-4o",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.096,
+      "event": "request",
+      "n": 5,
+      "q": "What is 7 cubed?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.096,
+      "event": "request",
+      "n": 6,
+      "q": "How many days are in a leap year?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.097,
+      "event": "request",
+      "n": 7,
+      "q": "What is the chemical symbol for gold?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.097,
+      "event": "request",
+      "n": 8,
+      "q": "What is the square root of 81?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.097,
+      "event": "request",
+      "n": 9,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.098,
+      "event": "request",
+      "n": 10,
+      "q": "What is 12 * 8?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.098,
+      "event": "request",
+      "n": 11,
+      "q": "Which planet is closest to the Sun?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.098,
+      "event": "request",
+      "n": 12,
+      "q": "What is 12 * 8?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.098,
+      "event": "request",
+      "n": 13,
+      "q": "What is the capital of Japan?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.098,
+      "event": "request",
+      "n": 14,
+      "q": "How many minutes are in 3 hours?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.098,
+      "event": "request",
+      "n": 15,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.098,
+      "event": "request",
+      "n": 16,
+      "q": "What is the chemical symbol for gold?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.098,
+      "event": "request",
+      "n": 17,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.099,
+      "event": "request",
+      "n": 18,
+      "q": "What is the chemical symbol for gold?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.099,
+      "event": "request",
+      "n": 19,
+      "q": "What is the largest ocean?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.099,
+      "event": "request",
+      "n": 20,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.099,
+      "event": "request",
+      "n": 21,
+      "q": "Why is 0.1 + 0.2 not exactly 0.3 in binary floating point? Answer yes or no: is it exact?",
+      "model": "gpt-4o",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.099,
+      "event": "request",
+      "n": 22,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.099,
+      "event": "request",
+      "n": 23,
+      "q": "What is the capital of Japan?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.099,
+      "event": "request",
+      "n": 24,
+      "q": "What is the chemical symbol for gold?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.099,
+      "event": "request",
+      "n": 25,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.099,
+      "event": "request",
+      "n": 26,
+      "q": "What is 144 divided by 12?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.099,
+      "event": "request",
+      "n": 27,
+      "q": "What is the capital of Japan?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.099,
+      "event": "request",
+      "n": 28,
+      "q": "What is 144 divided by 12?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 29,
+      "q": "Which planet is closest to the Sun?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 30,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 31,
+      "q": "What is 12 * 8?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 32,
+      "q": "What is 15 percent of 200?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 33,
+      "q": "What is 12 * 8?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 34,
+      "q": "Which planet is closest to the Sun?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 35,
+      "q": "What is the largest ocean?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 36,
+      "q": "How many days are in a leap year?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 37,
+      "q": "Why is the sum of two odd numbers always even? End with the single word: even or odd.",
+      "model": "gpt-4o",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 38,
+      "q": "What is 12 * 8?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 39,
+      "q": "How many minutes are in 3 hours?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 40,
+      "q": "What is 12 * 8?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 41,
+      "q": "How many minutes are in 3 hours?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 42,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 43,
+      "q": "How many minutes are in 3 hours?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.1,
+      "event": "request",
+      "n": 44,
+      "q": "What is the square root of 81?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.101,
+      "event": "request",
+      "n": 45,
+      "q": "Plan a budget: 1200 split equally over 3 teams, then one team spends 150. What does it have left?",
+      "model": "gpt-4o",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.101,
+      "event": "request",
+      "n": 46,
+      "q": "How many days are in a leap year?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.101,
+      "event": "request",
+      "n": 47,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.101,
+      "event": "request",
+      "n": 48,
+      "q": "Plan it: 4 workers need 6 days. How many days do 8 equal workers need?",
+      "model": "gpt-4o",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.101,
+      "event": "request",
+      "n": 49,
+      "q": "What is the capital of Japan?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.101,
+      "event": "request",
+      "n": 50,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.101,
+      "event": "request",
+      "n": 51,
+      "q": "What is the capital of Japan?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.101,
+      "event": "request",
+      "n": 52,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.101,
+      "event": "request",
+      "n": 53,
+      "q": "Refactor sum([x for x in range(5)]) mentally. What value does it return?",
+      "model": "gpt-4o",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 54,
+      "q": "What is the chemical symbol for gold?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 55,
+      "q": "What is 15 percent of 200?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 56,
+      "q": "What is the capital of Japan?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 57,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 58,
+      "q": "What is the capital of India?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 59,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 60,
+      "q": "How many days are in a leap year?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 61,
+      "q": "Plan a budget: 1200 split equally over 3 teams, then one team spends 150. What does it have left?",
+      "model": "gpt-4o",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 62,
+      "q": "What is the chemical symbol for gold?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 63,
+      "q": "What is the capital of India?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 64,
+      "q": "Why might a clock lose 5 minutes a day? How many minutes is that over 2 weeks?",
+      "model": "gpt-4o",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.102,
+      "event": "request",
+      "n": 65,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.103,
+      "event": "request",
+      "n": 66,
+      "q": "Why does binary search on 1024 sorted items need at most how many comparisons?",
+      "model": "gpt-4o",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.103,
+      "event": "request",
+      "n": 67,
+      "q": "How many minutes are in 3 hours?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.103,
+      "event": "request",
+      "n": 68,
+      "q": "What is 12 * 8?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.103,
+      "event": "request",
+      "n": 69,
+      "q": "Plan a budget: 1200 split equally over 3 teams, then one team spends 150. What does it have left?",
+      "model": "gpt-4o",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.103,
+      "event": "request",
+      "n": 70,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.103,
+      "event": "request",
+      "n": 71,
+      "q": "What is 12 * 8?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.103,
+      "event": "request",
+      "n": 72,
+      "q": "Plan it: 4 workers need 6 days. How many days do 8 equal workers need?",
+      "model": "gpt-4o",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.103,
+      "event": "request",
+      "n": 73,
+      "q": "What is 144 divided by 12?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.103,
+      "event": "request",
+      "n": 74,
+      "q": "A train covers 180 km in 2.5 hours. Why is its speed what it is? Give km/h.",
+      "model": "gpt-4o",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.104,
+      "event": "request",
+      "n": 75,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.104,
+      "event": "request",
+      "n": 76,
+      "q": "What is the chemical symbol for gold?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.104,
+      "event": "request",
+      "n": 77,
+      "q": "What is 12 * 8?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.104,
+      "event": "request",
+      "n": 78,
+      "q": "What is the chemical symbol for gold?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.104,
+      "event": "request",
+      "n": 79,
+      "q": "Why is 0.1 + 0.2 not exactly 0.3 in binary floating point? Answer yes or no: is it exact?",
+      "model": "gpt-4o",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.104,
+      "event": "request",
+      "n": 80,
+      "q": "How many sides does a hexagon have?",
+      "model": "gpt-4o-mini",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.104,
+      "event": "request",
+      "n": 81,
+      "q": "What is the chemical symbol for gold?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.104,
+      "event": "request",
+      "n": 82,
+      "q": "Which planet is closest to the Sun?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.104,
+      "event": "request",
+      "n": 83,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.104,
+      "event": "request",
+      "n": 84,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.105,
+      "event": "request",
+      "n": 85,
+      "q": "Plan the order: A must precede B, and C must precede A. Which task is first?",
+      "model": "gpt-4o",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.105,
+      "event": "request",
+      "n": 86,
+      "q": "What is the largest ocean?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.105,
+      "event": "request",
+      "n": 87,
+      "q": "Which planet is closest to the Sun?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.105,
+      "event": "request",
+      "n": 88,
+      "q": "How many days are in a leap year?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.105,
+      "event": "request",
+      "n": 89,
+      "q": "What is 12 * 8?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.105,
+      "event": "request",
+      "n": 90,
+      "q": "What is 7 cubed?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.105,
+      "event": "request",
+      "n": 91,
+      "q": "What is the capital of India?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.106,
+      "event": "request",
+      "n": 92,
+      "q": "Prove or disprove: 91 is prime. Reply prime or composite.",
+      "model": "gpt-4o",
+      "cache_hit": false,
+      "correct": true
+    },
+    {
+      "t": 1798025077.106,
+      "event": "request",
+      "n": 93,
+      "q": "Why might a clock lose 5 minutes a day? How many minutes is that over 2 weeks?",
+      "model": "gpt-4o",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.106,
+      "event": "request",
+      "n": 94,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.106,
+      "event": "request",
+      "n": 95,
+      "q": "What is the capital of Japan?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.106,
+      "event": "request",
+      "n": 96,
+      "q": "What is the capital of Japan?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.106,
+      "event": "request",
+      "n": 97,
+      "q": "Why is the sum of two odd numbers always even? End with the single word: even or odd.",
+      "model": "gpt-4o",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.106,
+      "event": "request",
+      "n": 98,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.106,
+      "event": "request",
+      "n": 99,
+      "q": "How many bytes are in a kibibyte?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    },
+    {
+      "t": 1798025077.106,
+      "event": "request",
+      "n": 100,
+      "q": "What is the capital of France?",
+      "model": "gpt-4o-mini",
+      "cache_hit": true,
+      "correct": true
+    }
+  ]
+}

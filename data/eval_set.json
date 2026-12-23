@@ -1,0 +1,102 @@
+[
+ {
+  "q": "What is the capital of France?",
+  "a": "Paris"
+ },
+ {
+  "q": "What is 12 * 8?",
+  "a": "96"
+ },
+ {
+  "q": "What is the capital of Japan?",
+  "a": "Tokyo"
+ },
+ {
+  "q": "How many minutes are in 3 hours?",
+  "a": "180"
+ },
+ {
+  "q": "What is the chemical symbol for gold?",
+  "a": "Au"
+ },
+ {
+  "q": "What is 144 divided by 12?",
+  "a": "12"
+ },
+ {
+  "q": "Which planet is closest to the Sun?",
+  "a": "Mercury"
+ },
+ {
+  "q": "How many days are in a leap year?",
+  "a": "366"
+ },
+ {
+  "q": "What is the square root of 81?",
+  "a": "9"
+ },
+ {
+  "q": "What is the capital of India?",
+  "a": "Delhi"
+ },
+ {
+  "q": "How many sides does a hexagon have?",
+  "a": "6"
+ },
+ {
+  "q": "What is 15 percent of 200?",
+  "a": "30"
+ },
+ {
+  "q": "What is the largest ocean?",
+  "a": "Pacific"
+ },
+ {
+  "q": "How many bytes are in a kibibyte?",
+  "a": "1024"
+ },
+ {
+  "q": "What is 7 cubed?",
+  "a": "343"
+ },
+ {
+  "q": "Why is the sum of two odd numbers always even? End with the single word: even or odd.",
+  "a": "even"
+ },
+ {
+  "q": "Plan the order: A must precede B, and C must precede A. Which task is first?",
+  "a": "C"
+ },
+ {
+  "q": "A train covers 180 km in 2.5 hours. Why is its speed what it is? Give km/h.",
+  "a": "72"
+ },
+ {
+  "q": "Refactor sum([x for x in range(5)]) mentally. What value does it return?",
+  "a": "10"
+ },
+ {
+  "q": "Why does binary search on 1024 sorted items need at most how many comparisons?",
+  "a": "11"
+ },
+ {
+  "q": "Plan a budget: 1200 split equally over 3 teams, then one team spends 150. What does it have left?",
+  "a": "250"
+ },
+ {
+  "q": "Prove or disprove: 91 is prime. Reply prime or composite.",
+  "a": "composite"
+ },
+ {
+  "q": "Why might a clock lose 5 minutes a day? How many minutes is that over 2 weeks?",
+  "a": "70"
+ },
+ {
+  "q": "Plan it: 4 workers need 6 days. How many days do 8 equal workers need?",
+  "a": "3"
+ },
+ {
+  "q": "Why is 0.1 + 0.2 not exactly 0.3 in binary floating point? Answer yes or no: is it exact?",
+  "a": "no"
+ }
+]

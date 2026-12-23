@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "provider": "offline",
+    "small_model": "gpt-4o-mini",
+    "large_model": "gpt-4o"
+  },
+  "data": {
+    "rows": [
+      {
+        "goal": "Weather in Chennai, and what is 250 USD in INR?",
+        "native_ok": true,
+        "hand_ok": true,
+        "native_tokens": 133,
+        "hand_tokens": 382
+      },
+      {
+        "goal": "Weather in Bhopal and London?",
+        "native_ok": true,
+        "hand_ok": true,
+        "native_tokens": 133,
+        "hand_tokens": 370
+      },
+      {
+        "goal": "Convert 40 EUR to USD and tell me the weather in Paris.",
+        "native_ok": true,
+        "hand_ok": false,
+        "native_tokens": 135,
+        "hand_tokens": 147
+      },
+      {
+        "goal": "What is 99 USD in INR?",
+        "native_ok": true,
+        "hand_ok": false,
+        "native_tokens": 73,
+        "hand_tokens": 117
+      },
+      {
+        "goal": "Weather in Tokyo?",
+        "native_ok": true,
+        "hand_ok": true,
+        "native_tokens": 79,
+        "hand_tokens": 266
+      },
+      {
+        "goal": "Give me the weather in Delhi and 10 USD in INR.",
+        "native_ok": true,
+        "hand_ok": true,
+        "native_tokens": 133,
+        "hand_tokens": 382
+      },
+      {
+        "goal": "I need 500 USD in INR and 20 EUR in USD.",
+        "native_ok": true,
+        "hand_ok": true,
+        "native_tokens": 121,
+        "hand_tokens": 385
+      },
+      {
+        "goal": "Weather in Mumbai, Chennai and Delhi please.",
+        "native_ok": true,
+        "hand_ok": false,
+        "native_tokens": 189,
+        "hand_tokens": 151
+      },
+      {
+        "goal": "How much is 75 EUR in USD?",
+        "native_ok": true,
+        "hand_ok": false,
+        "native_tokens": 75,
+        "hand_tokens": 118
+      },
+      {
+        "goal": "Is it clear in London? Also convert 5 USD to INR.",
+        "native_ok": true,
+        "hand_ok": true,
+        "native_tokens": 135,
+        "hand_tokens": 384
+      }
+    ],
+    "parallel_call_observed": true,
+    "max_parallel": 3,
+    "native": {
+      "reliability": 1.0,
+      "tokens": 1206,
+      "code_lines": 21
+    },
+    "hand_parsed": {
+      "reliability": 0.6,
+      "tokens": 2702,
+      "code_lines": 15
+    }
+  }
+}

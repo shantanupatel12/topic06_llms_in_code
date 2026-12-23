@@ -1,0 +1,180 @@
+{
+  "trace": "task2_context",
+  "provider": "offline",
+  "small_model": "gpt-4o-mini",
+  "large_model": "gpt-4o",
+  "events": [
+    {
+      "t": 1798025075.628,
+      "event": "probe",
+      "size": 2000,
+      "position": 0.05,
+      "found": true
+    },
+    {
+      "t": 1798025075.635,
+      "event": "probe",
+      "size": 2000,
+      "position": 0.5,
+      "found": true
+    },
+    {
+      "t": 1798025075.642,
+      "event": "probe",
+      "size": 2000,
+      "position": 0.95,
+      "found": true
+    },
+    {
+      "t": 1798025075.652,
+      "event": "probe",
+      "size": 8000,
+      "position": 0.05,
+      "found": true
+    },
+    {
+      "t": 1798025075.664,
+      "event": "probe",
+      "size": 8000,
+      "position": 0.5,
+      "found": true
+    },
+    {
+      "t": 1798025075.676,
+      "event": "probe",
+      "size": 8000,
+      "position": 0.95,
+      "found": true
+    },
+    {
+      "t": 1798025075.706,
+      "event": "probe",
+      "size": 32000,
+      "position": 0.05,
+      "found": true
+    },
+    {
+      "t": 1798025075.736,
+      "event": "probe",
+      "size": 32000,
+      "position": 0.5,
+      "found": false
+    },
+    {
+      "t": 1798025075.766,
+      "event": "probe",
+      "size": 32000,
+      "position": 0.95,
+      "found": true
+    },
+    {
+      "t": 1798025075.853,
+      "event": "probe",
+      "size": 100000,
+      "position": 0.05,
+      "found": true
+    },
+    {
+      "t": 1798025075.937,
+      "event": "probe",
+      "size": 100000,
+      "position": 0.5,
+      "found": false
+    },
+    {
+      "t": 1798025076.023,
+      "event": "probe",
+      "size": 100000,
+      "position": 0.95,
+      "found": true
+    },
+    {
+      "t": 1798025076.059,
+      "event": "truncation",
+      "input_tokens": 32036,
+      "window_tokens": 8000,
+      "needle_still_present": false,
+      "answered": false
+    },
+    {
+      "t": 1798025076.162,
+      "event": "map_reduce",
+      "answer": "ORCHID-5000",
+      "trial": 1,
+      "position": 0.05,
+      "correct": true
+    },
+    {
+      "t": 1798025076.256,
+      "event": "map_reduce",
+      "answer": "ORCHID-5037",
+      "trial": 2,
+      "position": 0.15,
+      "correct": true
+    },
+    {
+      "t": 1798025076.344,
+      "event": "map_reduce",
+      "answer": "ORCHID-5074",
+      "trial": 3,
+      "position": 0.25,
+      "correct": true
+    },
+    {
+      "t": 1798025076.437,
+      "event": "map_reduce",
+      "answer": "ORCHID-5111",
+      "trial": 4,
+      "position": 0.35,
+      "correct": true
+    },
+    {
+      "t": 1798025076.548,
+      "event": "map_reduce",
+      "answer": "ORCHID-5148",
+      "trial": 5,
+      "position": 0.45,
+      "correct": true
+    },
+    {
+      "t": 1798025076.662,
+      "event": "map_reduce",
+      "answer": "ORCHID-5185",
+      "trial": 6,
+      "position": 0.55,
+      "correct": true
+    },
+    {
+      "t": 1798025076.76,
+      "event": "map_reduce",
+      "answer": "ORCHID-5222",
+      "trial": 7,
+      "position": 0.65,
+      "correct": true
+    },
+    {
+      "t": 1798025076.855,
+      "event": "map_reduce",
+      "answer": "ORCHID-5259",
+      "trial": 8,
+      "position": 0.75,
+      "correct": true
+    },
+    {
+      "t": 1798025076.943,
+      "event": "map_reduce",
+      "answer": "ORCHID-5296",
+      "trial": 9,
+      "position": 0.85,
+      "correct": true
+    },
+    {
+      "t": 1798025077.029,
+      "event": "map_reduce",
+      "answer": "ORCHID-5333",
+      "trial": 10,
+      "position": 0.95,
+      "correct": true
+    }
+  ]
+}

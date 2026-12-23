@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "provider": "offline",
+    "small_model": "gpt-4o-mini",
+    "large_model": "gpt-4o"
+  },
+  "data": {
+    "requests": 100,
+    "unique_questions": 25,
+    "hits": 75,
+    "misses": 25,
+    "hit_rate": 0.75,
+    "per_model": {
+      "gpt-4o-mini": 83,
+      "gpt-4o": 17
+    },
+    "baseline": {
+      "usd": 0.008382500000000008,
+      "accuracy": 1.0
+    },
+    "routed": {
+      "usd": 0.0011778499999999998,
+      "accuracy": 1.0
+    },
+    "saving_pct": 85.9,
+    "accuracy_held": true
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "provider": "offline",
+    "small_model": "gpt-4o-mini",
+    "large_model": "gpt-4o"
+  },
+  "data": {
+    "grid": [
+      {
+        "size": 2000,
+        "position": 0.05,
+        "found": true
+      },
+      {
+        "size": 2000,
+        "position": 0.5,
+        "found": true
+      },
+      {
+        "size": 2000,
+        "position": 0.95,
+        "found": true
+      },
+      {
+        "size": 8000,
+        "position": 0.05,
+        "found": true
+      },
+      {
+        "size": 8000,
+        "position": 0.5,
+        "found": true
+      },
+      {
+        "size": 8000,
+        "position": 0.95,
+        "found": true
+      },
+      {
+        "size": 32000,
+        "position": 0.05,
+        "found": true
+      },
+      {
+        "size": 32000,
+        "position": 0.5,
+        "found": false
+      },
+      {
+        "size": 32000,
+        "position": 0.95,
+        "found": true
+      },
+      {
+        "size": 100000,
+        "position": 0.05,
+        "found": true
+      },
+      {
+        "size": 100000,
+        "position": 0.5,
+        "found": false
+      },
+      {
+        "size": 100000,
+        "position": 0.95,
+        "found": true
+      }
+    ],
+    "truncation": {
+      "input_tokens": 32036,
+      "window_tokens": 8000,
+      "needle_still_present": false,
+      "answered": false
+    },
+    "map_reduce": [
+      {
+        "trial": 1,
+        "position": 0.05,
+        "correct": true
+      },
+      {
+        "trial": 2,
+        "position": 0.15,
+        "correct": true
+      },
+      {
+        "trial": 3,
+        "position": 0.25,
+        "correct": true
+      },
+      {
+        "trial": 4,
+        "position": 0.35,
+        "correct": true
+      },
+      {
+        "trial": 5,
+        "position": 0.45,
+        "correct": true
+      },
+      {
+        "trial": 6,
+        "position": 0.55,
+        "correct": true
+      },
+      {
+        "trial": 7,
+        "position": 0.65,
+        "correct": true
+      },
+      {
+        "trial": 8,
+        "position": 0.75,
+        "correct": true
+      },
+      {
+        "trial": 9,
+        "position": 0.85,
+        "correct": true
+      },
+      {
+        "trial": 10,
+        "position": 0.95,
+        "correct": true
+      }
+    ],
+    "map_reduce_accuracy": 1.0,
+    "meets_90pct": true,
+    "document_words": 13027
+  }
+}

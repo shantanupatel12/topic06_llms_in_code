@@ -1,0 +1,228 @@
+{
+  "trace": "task1_tokens",
+  "provider": "offline",
+  "small_model": "gpt-4o-mini",
+  "large_model": "gpt-4o",
+  "events": [
+    {
+      "t": 1798025075.601,
+      "event": "measured",
+      "prompt": 1,
+      "kind": "short",
+      "predicted": 14,
+      "actual": 14,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00018209999999999998,
+      "actual_usd": 5.0999999999999995e-06
+    },
+    {
+      "t": 1798025075.602,
+      "event": "measured",
+      "prompt": 2,
+      "kind": "code",
+      "predicted": 16,
+      "actual": 16,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00018240000000000002,
+      "actual_usd": 5.4e-06
+    },
+    {
+      "t": 1798025075.602,
+      "event": "measured",
+      "prompt": 3,
+      "kind": "summary",
+      "predicted": 20,
+      "actual": 20,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.000183,
+      "actual_usd": 6e-06
+    },
+    {
+      "t": 1798025075.603,
+      "event": "measured",
+      "prompt": 4,
+      "kind": "translation",
+      "predicted": 15,
+      "actual": 15,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00018225,
+      "actual_usd": 5.25e-06
+    },
+    {
+      "t": 1798025075.603,
+      "event": "measured",
+      "prompt": 5,
+      "kind": "list",
+      "predicted": 15,
+      "actual": 15,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00018225,
+      "actual_usd": 5.25e-06
+    },
+    {
+      "t": 1798025075.603,
+      "event": "measured",
+      "prompt": 6,
+      "kind": "question",
+      "predicted": 12,
+      "actual": 12,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.0001818,
+      "actual_usd": 4.8e-06
+    },
+    {
+      "t": 1798025075.604,
+      "event": "measured",
+      "prompt": 7,
+      "kind": "writing",
+      "predicted": 17,
+      "actual": 17,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00018255000000000002,
+      "actual_usd": 5.55e-06
+    },
+    {
+      "t": 1798025075.604,
+      "event": "measured",
+      "prompt": 8,
+      "kind": "code",
+      "predicted": 23,
+      "actual": 23,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00018345,
+      "actual_usd": 6.449999999999999e-06
+    },
+    {
+      "t": 1798025075.605,
+      "event": "measured",
+      "prompt": 9,
+      "kind": "math",
+      "predicted": 15,
+      "actual": 15,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00018225,
+      "actual_usd": 5.25e-06
+    },
+    {
+      "t": 1798025075.605,
+      "event": "measured",
+      "prompt": 10,
+      "kind": "unicode",
+      "predicted": 25,
+      "actual": 25,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00018375,
+      "actual_usd": 6.75e-06
+    },
+    {
+      "t": 1798025075.605,
+      "event": "measured",
+      "prompt": 11,
+      "kind": "with-system",
+      "predicted": 25,
+      "actual": 25,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00018375,
+      "actual_usd": 6.75e-06
+    },
+    {
+      "t": 1798025075.606,
+      "event": "measured",
+      "prompt": 12,
+      "kind": "with-system",
+      "predicted": 27,
+      "actual": 27,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00018405,
+      "actual_usd": 7.049999999999999e-06
+    },
+    {
+      "t": 1798025075.606,
+      "event": "measured",
+      "prompt": 13,
+      "kind": "with-system",
+      "predicted": 31,
+      "actual": 31,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00018465000000000002,
+      "actual_usd": 7.65e-06
+    },
+    {
+      "t": 1798025075.606,
+      "event": "measured",
+      "prompt": 14,
+      "kind": "with-system",
+      "predicted": 26,
+      "actual": 26,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.0001839,
+      "actual_usd": 6.9e-06
+    },
+    {
+      "t": 1798025075.607,
+      "event": "measured",
+      "prompt": 15,
+      "kind": "with-system",
+      "predicted": 26,
+      "actual": 26,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.0001839,
+      "actual_usd": 6.9e-06
+    },
+    {
+      "t": 1798025075.607,
+      "event": "measured",
+      "prompt": 16,
+      "kind": "long",
+      "predicted": 138,
+      "actual": 138,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.0002007,
+      "actual_usd": 2.37e-05
+    },
+    {
+      "t": 1798025075.609,
+      "event": "measured",
+      "prompt": 17,
+      "kind": "long",
+      "predicted": 487,
+      "actual": 487,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00025305,
+      "actual_usd": 7.604999999999999e-05
+    },
+    {
+      "t": 1798025075.61,
+      "event": "measured",
+      "prompt": 18,
+      "kind": "long",
+      "predicted": 954,
+      "actual": 954,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00032310000000000005,
+      "actual_usd": 0.0001461
+    },
+    {
+      "t": 1798025075.613,
+      "event": "measured",
+      "prompt": 19,
+      "kind": "long",
+      "predicted": 1778,
+      "actual": 1778,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.00044669999999999996,
+      "actual_usd": 0.0002697
+    },
+    {
+      "t": 1798025075.617,
+      "event": "measured",
+      "prompt": 20,
+      "kind": "long",
+      "predicted": 3542,
+      "actual": 3542,
+      "error_pct": 0.0,
+      "estimated_max_usd": 0.0007113,
+      "actual_usd": 0.0005342999999999999
+    }
+  ]
+}

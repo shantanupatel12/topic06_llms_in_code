@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "provider": "offline",
+    "small_model": "gpt-4o-mini",
+    "large_model": "gpt-4o"
+  },
+  "data": {
+    "rows": [
+      {
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "runs": 20,
+        "unique": 1,
+        "unique_rate": 0.05,
+        "modal_share": 1.0,
+        "accuracy": 1.0
+      },
+      {
+        "temperature": 0.0,
+        "top_p": 0.3,
+        "runs": 20,
+        "unique": 1,
+        "unique_rate": 0.05,
+        "modal_share": 1.0,
+        "accuracy": 1.0
+      },
+      {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "runs": 20,
+        "unique": 3,
+        "unique_rate": 0.15,
+        "modal_share": 0.55,
+        "accuracy": 1.0
+      },
+      {
+        "temperature": 0.7,
+        "top_p": 0.3,
+        "runs": 20,
+        "unique": 3,
+        "unique_rate": 0.15,
+        "modal_share": 0.4,
+        "accuracy": 1.0
+      },
+      {
+        "temperature": 1.2,
+        "top_p": 1.0,
+        "runs": 20,
+        "unique": 3,
+        "unique_rate": 0.15,
+        "modal_share": 0.5,
+        "accuracy": 0.8
+      },
+      {
+        "temperature": 1.2,
+        "top_p": 0.3,
+        "runs": 20,
+        "unique": 3,
+        "unique_rate": 0.15,
+        "modal_share": 0.45,
+        "accuracy": 0.65
+      }
+    ],
+    "recommendation": "For agent decisions use temperature 0.0 with top_p 0.3: in this sweep it gave 100% accuracy and 1 unique output(s) in 20 runs (most common share 100%). Low randomness makes tool choices easier to reproduce and debug, though the API does not guarantee identical outputs even at temperature 0."
+  }
+}
